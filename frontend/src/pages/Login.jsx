@@ -5,7 +5,8 @@ import { useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext.jsx";
 import { apiRequest } from "../services/api.js";
 
-
+import "../App.css"
+import "../styles/login.css"
 
 const Login = () => {
   const navigate = useNavigate();
