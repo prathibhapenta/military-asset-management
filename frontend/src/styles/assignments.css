@@ -1,0 +1,790 @@
+/* =========================================================
+   ASSIGNMENTS PAGE
+========================================================= */
+
+.assignments-page {
+  width: 100%;
+  max-width: 1600px;
+  margin: 40px auto;
+
+  color: #1c2534;
+}
+
+
+/* =========================================================
+   PAGE HEADER
+========================================================= */
+
+.assignments-header {
+  margin-bottom: 24px;
+}
+
+.assignments-header h1 {
+  margin: 0;
+
+  color: #1c2534;
+
+  font-size: 28px;
+  font-weight: 650;
+
+  line-height: 1.25;
+  letter-spacing: -0.4px;
+}
+
+.assignments-header p {
+  margin: 6px 0 0;
+
+  color: #7b8798;
+
+  font-size: 14px;
+
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   LOADING
+========================================================= */
+
+.assignments-loading {
+  min-height: 250px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #315be8;
+
+  font-size: 14px;
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   MESSAGES
+========================================================= */
+
+.assignment-message {
+  width: 100%;
+
+  padding: 12px 15px;
+
+  margin-bottom: 18px;
+
+  border-radius: 8px;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  box-sizing: border-box;
+}
+
+.success-message {
+  background: #eff8f3;
+
+  border: 1px solid #cce8d8;
+
+  color: #16734a;
+}
+
+.error-message {
+  background: #fff4f3;
+
+  border: 1px solid #f1cfcb;
+
+  color: #c2413a;
+}
+
+
+/* =========================================================
+   FORMS CONTAINER
+========================================================= */
+
+.assignment-container {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 18px;
+
+  margin-bottom: 20px;
+}
+
+
+/* =========================================================
+   ASSIGNMENT / EXPENDITURE CARDS
+========================================================= */
+
+.assignment-card,
+.expenditure-card {
+  min-width: 0;
+
+  padding: 22px;
+
+  background: #ffffff;
+
+  border: 1px solid #e5e9ef;
+
+  border-radius: 11px;
+
+  box-shadow:
+    0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+
+/* =========================================================
+   CARD HEADINGS
+========================================================= */
+
+.assignment-card h2,
+.expenditure-card h2 {
+  margin: 0 0 20px;
+
+  color: #1c2534;
+
+  font-size: 19px;
+
+  font-weight: 650;
+
+  line-height: 1.3;
+}
+
+
+/* =========================================================
+   FORMS
+========================================================= */
+
+.assignment-form,
+.expenditure-form {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 17px;
+}
+
+
+/* =========================================================
+   FORM FIELD
+========================================================= */
+
+.form-field {
+  width: 100%;
+  min-width: 0;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 7px;
+}
+
+.form-field label {
+  color: #4d596b;
+
+  font-size: 12px;
+
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   INPUT / SELECT / TEXTAREA
+========================================================= */
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  background: #ffffff;
+
+  border: 1px solid #dce2ea;
+
+  border-radius: 7px;
+
+  color: #1c2534;
+
+  font-family: inherit;
+
+  font-size: 13px;
+
+  outline: none;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+
+/* =========================================================
+   INPUT / SELECT
+========================================================= */
+
+.form-field input,
+.form-field select {
+  height: 44px;
+
+  padding: 0 12px;
+}
+
+
+/* =========================================================
+   TEXTAREA
+========================================================= */
+
+.form-field textarea {
+  min-height: 44px;
+
+  height: 44px;
+
+  padding: 11px 12px;
+
+  resize: vertical;
+}
+
+
+/* =========================================================
+   PLACEHOLDER
+========================================================= */
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+  color: #9aa4b3;
+}
+
+
+/* =========================================================
+   INPUT HOVER
+========================================================= */
+
+.form-field input:hover,
+.form-field select:hover,
+.form-field textarea:hover {
+  border-color: #c9d1dc;
+}
+
+
+/* =========================================================
+   INPUT FOCUS
+========================================================= */
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  border-color: #315be8;
+
+  box-shadow:
+    0 0 0 3px rgba(49, 91, 232, 0.08);
+}
+
+
+/* =========================================================
+   SELECT
+========================================================= */
+
+.form-field select {
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   ASSIGNMENT BUTTON
+========================================================= */
+/* =========================================
+   ASSIGNMENT BUTTON
+========================================= */
+
+.assignment-submit-button {
+  grid-column: 1 / -1;
+
+  width: auto;
+  min-width: 150px;
+  height: 44px;
+
+  margin-top: 4px;
+  justify-self: end;
+
+  padding: 0 20px;
+
+  border: none;
+  border-radius: 7px;
+
+  background: #16865a;
+  color: #ffffff;
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.1s ease,
+    box-shadow 0.2s ease;
+}
+
+.assignment-submit-button:hover {
+  background: #117149;
+
+  box-shadow: 0 4px 10px rgba(22, 134, 90, 0.18);
+}
+
+.assignment-submit-button:active {
+  transform: translateY(1px);
+}
+
+
+/* =========================================
+   EXPENDITURE BUTTON
+========================================= */
+
+.expenditure-submit-button {
+  grid-column: 1 / -1;
+
+  width: auto;
+  min-width: 150px;
+  height: 44px;
+
+  margin-top: 4px;
+  justify-self: end;
+
+  padding: 0 20px;
+
+  border: none;
+  border-radius: 7px;
+
+  background: #c9362c;
+  color: #ffffff;
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.1s ease,
+    box-shadow 0.2s ease;
+}
+
+.expenditure-submit-button:hover {
+  background: #aa2c24;
+
+  box-shadow: 0 4px 10px rgba(201, 54, 44, 0.18);
+}
+
+.expenditure-submit-button:active {
+  transform: translateY(1px);
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+  .assignment-submit-button,
+  .expenditure-submit-button {
+    width: auto;
+    min-width: 140px;
+    justify-self: end;
+  }
+}
+
+@media (max-width: 480px) {
+  .assignment-submit-button,
+  .expenditure-submit-button {
+    min-width: 130px;
+    height: 42px;
+    padding: 0 16px;
+    font-size: 13px;
+  }
+}
+
+/* =========================================================
+   ASSIGNMENT HISTORY
+========================================================= */
+
+.assignment-history {
+  width: 100%;
+
+  background: #ffffff;
+
+  border: 1px solid #e5e9ef;
+
+  border-radius: 11px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+
+/* =========================================================
+   HISTORY HEADER
+========================================================= */
+
+.assignment-history-header {
+  min-height: 78px;
+
+  padding: 18px 22px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  border-bottom: 1px solid #e7eaf0;
+}
+
+.assignment-history-header h2 {
+  margin: 0;
+
+  color: #1c2534;
+
+  font-size: 18px;
+
+  font-weight: 650;
+}
+
+.assignment-history-header p {
+  margin: 4px 0 0;
+
+  color: #7b8798;
+
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   RECORD COUNT
+========================================================= */
+
+.assignment-count {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  min-height: 25px;
+
+  padding: 0 10px;
+
+  border-radius: 5px;
+
+  background: #edf2ff;
+
+  color: #315be8;
+
+  font-size: 11px;
+
+  font-weight: 600;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   TABLE WRAPPER
+========================================================= */
+
+.assignment-history .table-wrapper {
+  width: 100%;
+
+  overflow-x: auto;
+
+  scrollbar-width: thin;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.assignment-history table {
+  width: 100%;
+
+  min-width: 750px;
+
+  border-collapse: collapse;
+
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   TABLE HEADER
+========================================================= */
+
+.assignment-history thead {
+  background: #f8f9fb;
+}
+
+.assignment-history th {
+  height: 46px;
+
+  padding: 0 20px;
+
+  text-align: left;
+
+  color: #697587;
+
+  font-size: 11px;
+
+  font-weight: 650;
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.35px;
+
+  border-bottom: 1px solid #e7eaf0;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   TABLE BODY
+========================================================= */
+
+.assignment-history td {
+  height: 52px;
+
+  padding: 0 20px;
+
+  color: #374151;
+
+  border-bottom: 1px solid #edf0f3;
+
+  white-space: nowrap;
+}
+
+.assignment-history tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.assignment-history tbody tr {
+  transition: background 0.15s ease;
+}
+
+.assignment-history tbody tr:hover {
+  background: #fafbfc;
+}
+
+
+/* =========================================================
+   EQUIPMENT NAME
+========================================================= */
+
+.assignment-history .equipment-name {
+  color: #1c2534;
+
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   QUANTITY
+========================================================= */
+
+.assignment-history .quantity-cell {
+  color: #16734a;
+
+  font-weight: 650;
+}
+
+
+/* =========================================================
+   EMPTY TABLE
+========================================================= */
+
+.assignment-history .empty-table {
+  height: 140px !important;
+
+  text-align: center !important;
+
+  color: #8a94a5 !important;
+
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   LARGE TABLET
+========================================================= */
+
+@media (max-width: 1100px) {
+
+  .assignment-container {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 850px) {
+
+  .assignments-header h1 {
+    font-size: 25px;
+  }
+
+  .assignments-header p {
+    font-size: 13px;
+  }
+
+  .assignment-card,
+  .expenditure-card {
+    padding: 20px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+  .assignments-header {
+    margin-bottom: 20px;
+  }
+
+  .assignments-header h1 {
+    font-size: 23px;
+  }
+
+  .assignments-header p {
+    font-size: 13px;
+  }
+
+  .assignment-card,
+  .expenditure-card {
+    padding: 18px;
+
+    border-radius: 10px;
+  }
+
+  .assignment-card h2,
+  .expenditure-card h2 {
+    font-size: 17px;
+
+    margin-bottom: 18px;
+  }
+
+  .assignment-form,
+  .expenditure-form {
+    grid-template-columns: 1fr;
+
+    gap: 15px;
+  }
+
+  .assignment-submit-button,
+  .expenditure-submit-button {
+    grid-column: auto;
+  }
+
+  .assignment-history-header {
+    min-height: auto;
+
+    padding: 17px 18px;
+
+    align-items: flex-start;
+
+    flex-direction: column;
+
+    gap: 10px;
+  }
+
+  .assignment-history-header h2 {
+    font-size: 17px;
+  }
+
+  .assignment-history-header p {
+    font-size: 12px;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+  .assignments-header h1 {
+    font-size: 21px;
+  }
+
+  .assignments-header p {
+    font-size: 12px;
+  }
+
+  .assignment-message {
+    padding: 11px 13px;
+
+    font-size: 12px;
+  }
+
+  .assignment-card,
+  .expenditure-card {
+    padding: 16px;
+  }
+
+  .assignment-card h2,
+  .expenditure-card h2 {
+    font-size: 16px;
+  }
+
+  .form-field label {
+    font-size: 11px;
+  }
+
+  .form-field input,
+  .form-field select,
+  .form-field textarea {
+    font-size: 12px;
+  }
+
+  .form-field input,
+  .form-field select {
+    height: 42px;
+  }
+
+  .form-field textarea {
+    min-height: 42px;
+    height: 42px;
+  }
+
+  .assignment-submit-button,
+  .expenditure-submit-button {
+    height: 42px;
+
+    font-size: 12px;
+  }
+
+  .assignment-history {
+    border-radius: 10px;
+  }
+
+}

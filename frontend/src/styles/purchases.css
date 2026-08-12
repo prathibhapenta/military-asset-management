@@ -1,0 +1,666 @@
+/* =========================================================
+   PURCHASES PAGE
+========================================================= */
+
+.purchases-page {
+  width: 100%;
+  max-width: 1600px;
+  margin: 40px auto;
+}
+
+
+/* =========================================================
+   PAGE HEADER
+========================================================= */
+
+.page-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  margin-bottom: 24px;
+}
+
+.page-header h1 {
+  margin: 0;
+
+  color: #1c2534;
+
+  font-size: 28px;
+  font-weight: 650;
+
+  line-height: 1.25;
+
+  letter-spacing: -0.4px;
+}
+
+.page-header p {
+  margin: 6px 0 0;
+
+  color: #7b8798;
+
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   LOADING
+========================================================= */
+
+.purchases-loading {
+  min-height: 300px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #315be8;
+
+  font-size: 15px;
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   MESSAGES
+========================================================= */
+
+.purchase-message {
+  width: 100%;
+
+  padding: 12px 15px;
+
+  margin-bottom: 18px;
+
+  border-radius: 8px;
+
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.success-message {
+  background: #eef8f2;
+
+  border: 1px solid #cce8d7;
+
+  color: #197344;
+}
+
+.error-message {
+  background: #fff4f3;
+
+  border: 1px solid #f0cecb;
+
+  color: #c43c36;
+}
+
+
+/* =========================================================
+   FORM CARD
+========================================================= */
+
+.form-card {
+  width: 100%;
+
+  padding: 22px;
+
+  margin-bottom: 20px;
+
+  background: #ffffff;
+
+  border: 1px solid #e5e9ef;
+
+  border-radius: 11px;
+
+  box-shadow:
+    0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.form-card h2 {
+  margin: 0 0 20px;
+
+  color: #1c2534;
+
+  font-size: 18px;
+  font-weight: 650;
+}
+
+
+/* =========================================================
+   FORM
+========================================================= */
+
+.purchase-form {
+  width: 100%;
+}
+
+.form-grid {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 18px;
+}
+
+.form-group {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 7px;
+}
+
+.form-group label {
+  color: #4d596b;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   INPUTS / SELECT
+========================================================= */
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  height: 44px;
+
+  padding: 0 12px;
+
+  box-sizing: border-box;
+
+  background: #ffffff;
+
+  border: 1px solid #dce2ea;
+
+  border-radius: 7px;
+
+  color: #1c2534;
+
+  font-size: 13px;
+
+  outline: none;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.form-group input::placeholder {
+  color: #9aa4b3;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #315be8;
+
+  box-shadow:
+    0 0 0 3px rgba(49, 91, 232, 0.08);
+}
+
+.form-group input:hover,
+.form-group select:hover {
+  border-color: #c5ccd7;
+}
+
+
+/* Select */
+
+.form-group select {
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   FORM ACTIONS
+========================================================= */
+
+.form-actions {
+  margin-top: 20px;
+
+  display: flex;
+
+  justify-content: flex-end;
+}
+
+
+/* =========================================================
+   PRIMARY BUTTON
+========================================================= */
+
+.primary-button {
+  min-width: 150px;
+  height: 44px;
+
+  padding: 0 20px;
+
+  border: none;
+
+  border-radius: 7px;
+
+  background: #315be8;
+
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.1s ease,
+    box-shadow 0.2s ease;
+}
+
+.primary-button:hover {
+  background: #274bc9;
+
+  box-shadow:
+    0 4px 10px rgba(49, 91, 232, 0.18);
+}
+
+.primary-button:active {
+  transform: translateY(1px);
+}
+
+.primary-button:disabled {
+  background: #aeb9d9;
+
+  cursor: not-allowed;
+
+  box-shadow: none;
+
+  transform: none;
+}
+
+
+/* =========================================================
+   TABLE CARD
+========================================================= */
+
+.table-card {
+  width: 100%;
+
+  background: #ffffff;
+
+  border: 1px solid #e5e9ef;
+
+  border-radius: 11px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+
+/* =========================================================
+   TABLE HEADER
+========================================================= */
+
+.table-card-header {
+  min-height: 76px;
+
+  padding: 18px 22px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  border-bottom: 1px solid #e7eaf0;
+}
+
+.table-card-header h2 {
+  margin: 0;
+
+  color: #1c2534;
+
+  font-size: 18px;
+  font-weight: 650;
+}
+
+.table-card-header p {
+  margin: 4px 0 0;
+
+  color: #7b8798;
+
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   RECORD COUNT
+========================================================= */
+
+.record-count {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  min-height: 30px;
+
+  padding: 0 11px;
+
+  border-radius: 15px;
+
+  background: #edf2ff;
+
+  color: #315be8;
+
+  font-size: 11px;
+  font-weight: 600;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   TABLE WRAPPER
+========================================================= */
+
+.table-wrapper {
+  width: 100%;
+
+  overflow-x: auto;
+
+  scrollbar-width: thin;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.table-wrapper table {
+  width: 100%;
+
+  min-width: 800px;
+
+  border-collapse: collapse;
+
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   TABLE HEAD
+========================================================= */
+
+.table-wrapper thead {
+  background: #f8f9fb;
+}
+
+.table-wrapper th {
+  height: 48px;
+
+  padding: 0 22px;
+
+  text-align: left;
+
+  color: #697587;
+
+  font-size: 11px;
+  font-weight: 650;
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.4px;
+
+  border-bottom: 1px solid #e7eaf0;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   TABLE BODY
+========================================================= */
+
+.table-wrapper td {
+  height: 52px;
+
+  padding: 0 22px;
+
+  color: #374151;
+
+  border-bottom: 1px solid #edf0f3;
+
+  white-space: nowrap;
+}
+
+.table-wrapper tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.table-wrapper tbody tr {
+  transition: background 0.15s ease;
+}
+
+.table-wrapper tbody tr:hover {
+  background: #fafbfc;
+}
+
+
+/* =========================================================
+   EQUIPMENT NAME
+========================================================= */
+
+.equipment-name {
+  font-weight: 550;
+
+  color: #1c2534;
+}
+
+
+/* =========================================================
+   CATEGORY BADGE
+========================================================= */
+
+.category-badge {
+  display: inline-flex;
+
+  align-items: center;
+
+  min-height: 26px;
+
+  padding: 0 9px;
+
+  border-radius: 5px;
+
+  background: #edf2ff;
+
+  color: #315be8;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   QUANTITY
+========================================================= */
+
+.quantity-cell {
+  font-weight: 650;
+
+  color: #315be8 !important;
+}
+
+
+/* =========================================================
+   EMPTY TABLE
+========================================================= */
+
+.empty-table {
+  height: 140px !important;
+
+  text-align: center !important;
+
+  color: #8a94a5 !important;
+
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1100px) {
+
+  .form-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+}
+
+
+/* =========================================================
+   SMALL TABLET
+========================================================= */
+
+@media (max-width: 800px) {
+
+  .purchases-page {
+    width: 100%;
+  }
+
+  .page-header h1 {
+    font-size: 25px;
+  }
+
+  .page-header p {
+    font-size: 13px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+
+    gap: 15px;
+  }
+
+  .form-card {
+    padding: 20px;
+  }
+
+  .form-actions {
+    justify-content: flex-start;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+  .page-header {
+    margin-bottom: 20px;
+  }
+
+  .page-header h1 {
+    font-size: 23px;
+  }
+
+  .page-header p {
+    font-size: 12px;
+  }
+
+  .form-card {
+    padding: 17px;
+  }
+
+  .form-card h2 {
+    font-size: 17px;
+
+    margin-bottom: 17px;
+  }
+
+  .table-card-header {
+    min-height: auto;
+
+    padding: 17px;
+
+    align-items: flex-start;
+
+    gap: 10px;
+  }
+
+  .table-card-header h2 {
+    font-size: 17px;
+  }
+
+  .table-card-header p {
+    font-size: 12px;
+  }
+
+  .record-count {
+    font-size: 10px;
+  }
+
+  .purchase-message {
+    font-size: 12px;
+  }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+  .page-header {
+    flex-direction: column;
+
+    gap: 4px;
+  }
+
+  .page-header h1 {
+    font-size: 21px;
+  }
+
+  .form-card {
+    padding: 15px;
+  }
+
+  .form-group input,
+  .form-group select {
+    height: 42px;
+
+    font-size: 12px;
+  }
+
+  .form-actions {
+    width: 100%;
+  }
+
+  .primary-button {
+    width: 100%;
+  }
+
+  .table-card-header {
+    flex-direction: column;
+
+    align-items: flex-start;
+  }
+
+  .table-wrapper th,
+  .table-wrapper td {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
